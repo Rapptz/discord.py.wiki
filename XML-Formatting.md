@@ -1,1 +1,0 @@
-When editing an XML, do not touch the design tab, modify the code directly from the text tab. Use pre-existing XML layouts from other activity pages and modify to suit the design. 
